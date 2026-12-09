@@ -1,0 +1,149 @@
+/* ================= responsive ================= */
+
+/* tablet */
+@media (max-width: 992px) {
+  .countainer {
+    width: 90%;
+  }
+  .navbar {
+    width: 90%;
+  }
+
+  /* hero */
+  .hero {
+    height: auto;
+  }
+  .hero .countainer {
+    flex-direction: column;
+    row-gap: 60px;
+  }
+  .hero-content,
+  .hero-img {
+    width: 100%;
+  }
+  .hero-btn {
+    width: auto;
+    align-self: flex-start;
+  }
+
+  /* articles + sidebar */
+  .artical .countainer {
+    flex-direction: column;
+  }
+  .artical-content,
+  .aricle-review {
+    width: 100%;
+  }
+  .aricle-review {
+    margin-left: 0;
+    position: static;
+  }
+
+  /* authors */
+  .author-cards {
+    flex-wrap: wrap;
+    row-gap: 30px;
+  }
+  .single-card {
+    width: 45%;
+  }
+
+  /* community */
+  .about {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+  .about-content,
+  .about-review {
+    width: 100%;
+  }
+
+  /* footer */
+  .footer-top {
+    flex-wrap: wrap;
+    row-gap: 40px;
+  }
+  .footer-brand {
+    width: 100%;
+  }
+  .footer-cat,
+  .footer-news {
+    width: 45%;
+  }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  /* navbar */
+  .nav-links {
+    display: none;
+  }
+  .logo {
+    font-size: 22px;
+  }
+
+  /* hero */
+  .hero-text h2 {
+    font-size: 36px;
+  }
+  .hero-btns {
+    flex-direction: column;
+    row-gap: 15px;
+  }
+  .f-btn,
+  .r-btn {
+    width: 100%;
+  }
+  .hero-photo {
+    width: 100%;
+  }
+
+  /* articles */
+  .caption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .caption h3 {
+    font-size: 34px;
+  }
+  .cards {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .card-img {
+    width: 100%;
+  }
+  .card-img img {
+    margin-left: 0;
+  }
+  .card-content {
+    padding-left: 0;
+  }
+  .card-des {
+    flex-wrap: wrap;
+  }
+
+  /* authors */
+  .single-card {
+    width: 100%;
+  }
+
+  /* community */
+  .about-card {
+    width: 100%;
+    margin-left: 0;
+  }
+  .about-btn {
+    width: 100%;
+  }
+  /* footer */
+  .footer-cat,
+  .footer-news {
+    width: 100%;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 20px;
+  }
+}
